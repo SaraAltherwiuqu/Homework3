@@ -1,0 +1,32 @@
+[2026-02-26T00:06:23] INVALID INPUT: "NO ARGUMENTS"
+InsufficientArgumentsException: You must provide 2 arguments: <catalogFile.txt> <operation>
+[2026-02-26T01:00:29] INVALID INPUT: "NO ARGUMENTS"
+InsufficientArgumentsException: You must provide 2 arguments: <catalogFile.txt> <operation>
+[2026-02-26T01:00:43] INVALID INPUT: "NO ARGUMENTS"
+InsufficientArgumentsException: You must provide 2 arguments: <catalogFile.txt> <operation>
+[2026-02-26T01:01:52] INVALID INPUT: "catalog.pdf"
+InvalidFileNameException: Catalog file must end with .txt
+[2026-02-26T01:09:41] INVALID INPUT: "Operating Systems:Andrew Tanenbaum:9780131429383:2"
+DuplicateISBNException: ISBN already exists
+[2026-02-26T01:09:41] INVALID INPUT: "Operating Systems:Andrew Tanenbaum:9780131429383:2"
+DuplicateISBNException: ISBN already exists
+[2026-02-26T01:10:40] INVALID INPUT: "Bad ISBN:Author:123ABC4567890:2"
+InvalidISBNException: ISBN must contain exactly 13 digits.
+[2026-02-26T01:11:07] INVALID INPUT: "Zero Copies:Author:9781234567890:0"
+MalformedBookEntryException: Copies must be a positive integer greater than zero.
+[2026-02-26T01:11:26] INVALID INPUT: "Incomplete:Author:9781234567890"
+MalformedBookEntryException: New book record must be: title:author:isbn:copies
+[2026-02-26T01:13:17] INVALID LINE: "Broken Book::9780134685991:4"
+MalformedBookEntryException: Author cannot be empty.
+[2026-02-26T01:14:08] INVALID LINE: "Broken Book::9780134685991:4"
+MalformedBookEntryException: Author cannot be empty.
+[2026-02-26T01:14:08] INVALID INPUT: "9781118771334"
+DuplicateISBNException: More than one book found with ISBN: 9781118771334
+[2026-02-26T01:14:08] INVALID INPUT: "9781118771334"
+DuplicateISBNException: More than one book found with ISBN: 9781118771334
+[2026-02-26T01:15:44] INVALID LINE: "Broken Book::9780134685991:4"
+MalformedBookEntryException: Author cannot be empty.
+[2026-02-26T01:15:44] INVALID INPUT: "9781118771334"
+DuplicateISBNException: More than one book found with ISBN: 9781118771334
+[2026-02-26T01:15:44] INVALID INPUT: "9781118771334"
+DuplicateISBNException: More than one book found with ISBN: 9781118771334
